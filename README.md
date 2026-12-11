@@ -8,7 +8,7 @@
 >
 > This extreme example suggests that there may be no clear boundary between MGT and HWT, because the distribution of MGT is, in fact, a conditional probability distribution influenced by human-provided prompts, rather than a purely machine-generated distribution.
 >
-> Does this mean that MGT detection is an unsolvable problem? Perhaps yes, but also no.
+> Does this mean that MGT detection is an unsolvable problem? Perhaps yes, but also no. This is a philosophical question.
 >
 > The absence of a clear boundary between MGT and HWT does not contradict the efforts to categorize text into three major classes — MGT, Human-AI Mixed Text, and HWT — for detection. It is not contradictory between the fact that these parts may not have clearly defined boundaries in practice and the fact that they are distinctly different from one another as a whole. Nor does the pursuit of better solutions within the current research framework contradict the possibility that this problem may ultimately be unsolvable. Binary classification, ternary classification, and n-class classification are not mutually contradictory either. Multi-class classification needs to build upon the foundations of binary classification, and we believe that every advance will lay the groundwork for greater advances in the future.
 >
