@@ -1,5 +1,21 @@
 # Awesome MGT Detection
 
+> **2026.12.11 Pinned Reflections:** 
+>
+> I'm glad to see so many people taking an interest in this repository. Recently, I've been thinking about a question that I'd like to invite everyone to reflect on.
+>
+> ***Suppose I write a piece of HWT and ask GPT to reproduce it verbatim without making any modifications, and it does exactly that. Should the resulting text be classified as MGT, HWT, or Machine-Paraphrased HWT?***
+>
+> This extreme example suggests that there may be no clear boundary between MGT and HWT, because the distribution of MGT is, in fact, a conditional probability distribution influenced by human-provided prompts, rather than a purely machine-generated distribution.
+>
+> Does this mean that MGT detection is an unsolvable problem? Perhaps yes, but also no.
+>
+> The absence of a clear boundary between MGT and HWT does not contradict the efforts to categorize text into three major classes — MGT, Human-AI Mixed Text, and HWT — for detection. It is not contradictory between the fact that these parts may not have clearly defined boundaries in practice and the fact that they are distinctly different from one another as a whole. Nor does the pursuit of better solutions within the current research framework contradict the possibility that this problem may ultimately be unsolvable. Binary classification, ternary classification, and n-class classification are not mutually contradictory either. Multi-class classification needs to build upon the foundations of binary classification, and we believe that every advance will lay the groundwork for greater advances in the future.
+>
+> **The possibility that this problem may be unsolvable does not mean that we should abandon our efforts to advance research within the existing framework. Of course, this does not negate the urgent need for a more revolutionary evolution of the detection paradigm, even if a paradigm capable of completely solving the problem may never exist.**
+>
+> Ultimately, I hope that the field of MGT detection will continue to advance and that increasingly effective solutions to this problem will emerge in the future.
+
 2026.11.9 marked: EMNLP 2026 and ICML 2026 to be updated.
 
 ## TOC
